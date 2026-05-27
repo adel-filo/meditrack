@@ -1,0 +1,16 @@
+﻿namespace Meditrack.Api.Models;
+
+public class OrderItem
+{
+    public Guid Id { get; set; } = Guid.NewGuid();
+
+    public Guid OrderId { get; set; }
+
+    public Order? Order { get; set; }
+
+    public Guid MedicationId { get; set; }
+
+    public Medication? Medication { get; set; }
+
+    public int Quantity { get; set; }
+}

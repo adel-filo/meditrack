@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MediTrack.Api.Tests/MediTrack.Api.Tests.csproj" Id="787fa5e5-b4ef-4d55-9be0-18869aebafc2" />
+  <Project Path="MediTrack.Api/MediTrack.Api.csproj" />
+</Solution>
